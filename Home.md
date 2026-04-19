@@ -19,7 +19,8 @@ The client is expected to use two endpoints in the following sequence:
 
 ## High level architecture diagram
 
-<img width="1746" height="560" alt="idempotency_service_v2" src="https://github.com/user-attachments/assets/f34661da-daa6-4eeb-9930-ab5d32d40e0c" />
+<img width="2049" height="833" alt="idempotency_service_v2" src="https://github.com/user-attachments/assets/1630b8f1-7769-4b52-897a-fe7279c513a6" />
+
 
 ---
 
